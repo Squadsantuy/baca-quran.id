@@ -37,7 +37,9 @@ const config = {
 		preserve: ['ld+json']
 	}),
 
-	kit: {
+	kit: { 
+    path: {
+      base: '/baca-quran.id'},
 		version: {
 			name: `${gitRev}-${dateRev}`
 		},
@@ -56,7 +58,7 @@ const config = {
 			assets: 'build',
 			fallback: '404.html',
 			precompress: false,
-			strict: true
+			strict: false,
 		}),
 		prerender: {
 			crawl: false,
